@@ -1,0 +1,37 @@
+<!--Create 3 'p' tags with id 'yellow', 'red', 'green'. Background color and border must be as described below.
+
+id	Background	Border-width	Border-color
+yellow	yellow	1px	green
+red	red	1px	black
+green	green	1px	yellow
+Output:
+output-->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        #yellow {
+            border: 1px solid green;
+            background-color: greenyellow;
+        }
+        
+        #red {
+            border: 1px solid black;
+            background-color: brown;
+        }
+        
+        #green {
+            border: 1px solid rgb(240, 240, 8);
+            background-color: rgb(9, 160, 9);
+        }
+    </style>
+</head>
+
+<body>
+    <p id="yellow">Paragraph1</p>
+    <p id="red">Paragraph2</p>
+    <p id="green">paragraph3</p>
+</body>
+
+</html>
